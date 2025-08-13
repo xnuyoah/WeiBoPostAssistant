@@ -1,0 +1,222 @@
+[
+  {
+    "display_name": "互联网",
+    "id": 6,
+    "object_id": "1042015:tagCategory_001"
+  },
+  {
+    "display_name": "投资理财",
+    "id": 8,
+    "object_id": "1042015:tagCategory_019"
+  },
+  {
+    "display_name": "社会时政",
+    "id": 9,
+    "object_id": "1042015:tagCategory_060"
+  },
+  {
+    "display_name": "教育培训",
+    "id": 10,
+    "object_id": "1042015:tagCategory_024"
+  },
+  {
+    "display_name": "房地产",
+    "id": 11,
+    "object_id": "1042015:tagCategory_058"
+  },
+  {
+    "display_name": "汽车",
+    "id": 12,
+    "object_id": "1042015:tagCategory_029"
+  },
+  {
+    "display_name": "健康医疗",
+    "id": 14,
+    "object_id": "1042015:tagCategory_006"
+  },
+  {
+    "display_name": "时尚",
+    "id": 15,
+    "object_id": "1042015:tagCategory_026"
+  },
+  {
+    "display_name": "旅游出行",
+    "id": 16,
+    "object_id": "1042015:tagCategory_025"
+  },
+  {
+    "display_name": "星座命理",
+    "id": 20,
+    "object_id": "1042015:tagCategory_027"
+  },
+  {
+    "display_name": "运动健身",
+    "id": 23,
+    "object_id": "1042015:tagCategory_045"
+  },
+  {
+    "display_name": "历史",
+    "id": 27,
+    "object_id": "1042015:tagCategory_061"
+  },
+  {
+    "display_name": "游戏竞技",
+    "id": 28,
+    "object_id": "1042015:tagCategory_032"
+  },
+  {
+    "display_name": "电影",
+    "id": 30,
+    "object_id": "1042015:tagCategory_033"
+  },
+  {
+    "display_name": "体育",
+    "id": 34,
+    "object_id": "1042015:tagCategory_012"
+  },
+  {
+    "display_name": "综艺节目",
+    "id": 71,
+    "object_id": "1042015:tagCategory_036"
+  },
+  {
+    "display_name": "美妆",
+    "id": 72,
+    "object_id": "1042015:tagCategory_011"
+  },
+  {
+    "display_name": "音乐",
+    "id": 73,
+    "object_id": "1042015:tagCategory_046"
+  },
+  {
+    "display_name": "公益",
+    "id": 74,
+    "object_id": "1042015:tagCategory_048"
+  },
+  {
+    "display_name": "娱乐明星",
+    "id": 80,
+    "object_id": "1042015:tagCategory_050"
+  },
+  {
+    "display_name": "电视剧",
+    "id": 142,
+    "object_id": "1042015:tagCategory_034"
+  },
+  {
+    "display_name": "动漫",
+    "id": 158,
+    "object_id": "1042015:tagCategory_009"
+  },
+  {
+    "display_name": "军事",
+    "id": 175,
+    "object_id": "1042015:tagCategory_007"
+  },
+  {
+    "display_name": "读书作家",
+    "id": 196,
+    "object_id": "1042015:tagCategory_044"
+  },
+  {
+    "display_name": "人文艺术",
+    "id": 462,
+    "object_id": "1042015:tagCategory_004"
+  },
+  {
+    "display_name": "美女帅哥",
+    "id": 463,
+    "object_id": "1042015:tagCategory_039"
+  },
+  {
+    "display_name": "情感两性",
+    "id": 469,
+    "object_id": "1042015:tagCategory_018"
+  },
+  {
+    "display_name": "搞笑幽默",
+    "id": 475,
+    "object_id": "1042015:tagCategory_020"
+  },
+  {
+    "display_name": "美食",
+    "id": 480,
+    "object_id": "1042015:tagCategory_041"
+  },
+  {
+    "display_name": "摄影拍照",
+    "id": 494,
+    "object_id": "1042015:tagCategory_021"
+  },
+  {
+    "display_name": "政府政务",
+    "id": 505,
+    "object_id": "1042015:tagCategory_023"
+  },
+  {
+    "display_name": "动物宠物",
+    "id": 533,
+    "object_id": "1042015:tagCategory_010"
+  },
+  {
+    "display_name": "母婴育儿",
+    "id": 538,
+    "object_id": "1042015:tagCategory_028"
+  },
+  {
+    "display_name": "设计美学",
+    "id": 549,
+    "object_id": "1042015:tagCategory_043"
+  },
+  {
+    "display_name": "数码",
+    "id": 561,
+    "object_id": "1042015:tagCategory_031"
+  },
+  {
+    "display_name": "科学科普",
+    "id": 585,
+    "object_id": "1042015:tagCategory_035"
+  },
+  {
+    "display_name": "健康养生",
+    "id": 592,
+    "object_id": "1042015:tagCategory_005"
+  },
+  {
+    "display_name": "宗教",
+    "id": 604,
+    "object_id": "1042015:tagCategory_017"
+  },
+  {
+    "display_name": "法律",
+    "id": 609,
+    "object_id": "1042015:tagCategory_030"
+  },
+  {
+    "display_name": "婚庆服务",
+    "id": 616,
+    "object_id": "1042015:tagCategory_015"
+  },
+  {
+    "display_name": "收藏",
+    "id": 623,
+    "object_id": "1042015:tagCategory_10001"
+  },
+  {
+    "display_name": "职场",
+    "id": 628,
+    "object_id": "1042015:tagCategory_042"
+  },
+  {
+    "display_name": "家装家居",
+    "id": 635,
+    "object_id": "1042015:tagCategory_055"
+  },
+  {
+    "display_name": "其他",
+    "id": 1004,
+    "object_id": "1042015:tagCategory_1004"
+  }
+]
