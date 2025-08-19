@@ -26,11 +26,12 @@ class WeiBoPostAssistant:
         self.uid, self.cookies = WeiBoLogin().get_cookies(nickname=nickname)
 
     def _get_xsrf_token(self) -> str:
-        res = requests.get(
+        res = req.get(
             "https://weibo.com/ajax/statuses/config?type=uid",
             cookies=self.cookies,
             verify=False,
         )
+        print(res.text)
         return res.cookies["XSRF-TOKEN"]
 
     def __init__(self, nickname: str):
@@ -226,6 +227,34 @@ class WeiBoPostAssistant:
             logger.error(f"Upload Img Error: {res_json}")
             return None
         return res_json.get("data").get("pics").get("pic_1").get("pid")
+
+    def check_cookies(self):
+        headers = {
+            "accept": "application/json, text/plain, */*",
+            "accept-language": "zh-CN,zh;q=0.9",
+            "cache-control": "no-cache",
+            "client-version": "v2.47.103",
+            "pragma": "no-cache",
+            "priority": "u=1, i",
+            "referer": "https://weibo.com/",
+            "sec-ch-ua": '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+            "sec-ch-ua-mobile": "?0",
+            "sec-ch-ua-platform": '"Windows"',
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "same-origin",
+            "server-version": "v2025.08.19.1",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+            "x-requested-with": "XMLHttpRequest",
+            "x-xsrf-token": self.xsrf_token,
+        }
+        res = self.h2_session.get(
+            "https://weibo.com/ajax/feed/allGroups", headers=headers
+        )
+        if "你的账号异常行为频率较高" in res.text:
+            logger.warning(f"账号需要验证，res：{res.json()}")
+        else:
+            logger.info("账号无异常，继续")
 
     def create_collection(
         self,
@@ -700,18 +729,19 @@ class WeiBoPostAssistant:
 
 
 if __name__ == "__main__":
-    assistant = WeiBoPostAssistant(nickname="xeliauk9")
+    assistant = WeiBoPostAssistant(nickname="那个报纸")
+    assistant.check_cookies()
 
     # 上传图片
     # assistant.upload_img(r"C:\Users\xeliauk\Downloads\ai.jpeg")
     # 获取视频封面
     # media_info = assistant._get_video_cover("5199194412220497")
     # print(eval(media_info))
-    assistant.publish_video(
-        title="天上飞呀飞",
-        content="天上飞呀飞",
-        video_path=r"C:\Users\xeliauk\Downloads\2.mp4",
-    )
+    # assistant.publish_video(
+    #     title="天上飞呀飞",
+    #     content="天上飞呀飞",
+    #     video_path=r"C:\Users\xeliauk\Downloads\2.mp4",
+    # )
 
     # # 创建专栏并获取专栏id，以及专栏标题
     # coll_id,coll_title = assistant.create_collection(

@@ -1,0 +1,93 @@
+import requests
+
+cookies = {
+    "SUB": "_2A25FaSo0DeRxGeBG41YY8inPzjSIHXVkPzr8rDV6PUJbkdAbLWXykWpNQfmaYY4jiD33I2jcKSzdEoKIhWK9d4zp",
+}
+
+headers = {
+    "accept": "application/json, text/plain, */*",
+    "accept-language": "zh-CN,zh;q=0.9",
+    "cache-control": "no-cache",
+    "content-type": "application/x-www-form-urlencoded",
+    "origin": "https://card.weibo.com",
+    "pragma": "no-cache",
+    "priority": "u=1, i",
+    "referer": "https://card.weibo.com/article/v3/editor",
+    "sec-ch-ua": '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
+    "sec-ch-ua-mobile": "?0",
+    "sec-ch-ua-platform": '"Windows"',
+    "sec-fetch-dest": "empty",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-site": "same-origin",
+    "sn-reqid": "orbJN5NmVhcRixtI",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+}
+
+params = {
+    "uid": "6884416811",
+    "id": "3704593",
+    "_rid": "orbJN5NmVhcRixtI",
+}
+
+data = {
+    "id": "",
+    "title": "当AI开始做梦：这场技术风暴正改写人类文明",
+    "updated": "2025-08-19 23:07:24",
+    "subtitle": "",
+    "type": "",
+    "status": "0",
+    "is_article_free": "0",
+    "is_draft_to_svip": "0",
+    "svip_protocol_type": "0",
+    "is_word": "0",
+    "publish_at": "",
+    "error_msg": "",
+    "error_code": "0",
+    "collection": "[]",
+    "free_content": "",
+    "content": '<p>当AI开始"做梦"：这场技术风暴正改写人类文明&nbsp;</p><card data-card-id="1034:5200317449437311" data-card-type="video">&nbsp;</card><p>朋友，你有没有发现昨天还只能靠人工一手一脚写的新闻稿，今天已经被AI几分钟自动生成；</p><p>从前觉得像是“黑科技”遥不可期的智能语音助手，现在不仅能打字、能聊天，还能帮你写诗、讲故事；</p><p>玩游戏的时候，NPC都能开始“自作主张”跟你聊人生哲学；</p><figure class="image"><img src="https://wx3.sinaimg.cn/large/007vWs7sgy1i4h9wh5lxij31bh0u0guu.jpg" alt="213810_070.jpg"></figure><p>你刷视频、看小说时下手的“短视频剧本脚本”“故事生成器”，背后几乎有个“大模型大脑”。</p><p>这是个震撼却非常真实的现实——大模型，正在改写我们的思维方式，甚至我们的“认知边界”。</p>',
+    "cover": "https://wx2.sinaimg.cn/large/007vWs7sgy1i4h9wh5lxij31bh0u0guu.jpg",
+    "summary": '当AI开始"做梦"：这场技术风暴正改写人类文明朋友，你有没有发现昨天还只能...',
+    "writer": "",
+    "extra": "[]",
+    "article_recommend": "{}",
+    "publish_local_at": "",
+    "timestamp": "",
+    "only_render_h5": "0",
+    "is_ai_plugins": "0",
+    "is_aigc_used": "0",
+    "is_v4": "1",
+    "follow_to_read": "0",
+    "follow_to_read_detail[result]": "1",
+    "follow_to_read_detail[x]": "0",
+    "follow_to_read_detail[y]": "0",
+    "follow_to_read_detail[readme_link]": "http://t.cn/A6UnJsqW",
+    "follow_to_read_detail[level]": "",
+    "follow_to_read_detail[daily_limit]": "1",
+    "follow_to_read_detail[daily_limit_notes]": "非认证用户单日仅限1篇文章使用",
+    "follow_to_read_detail[show_level_tips]": "0",
+    "isreward": "0",
+    "isreward_tips": "",
+    "isreward_tips_url": "https://card.weibo.com/article/v3/aj/editor/draft/applyisrewardtips?uid6884416811",
+    "pay_setting": "[]",
+    "source": "0",
+    "action": "2",
+    "is_single_pay_new": "0",
+    "money": "0",
+    "is_vclub_single_pay": "0",
+    "vclub_single_pay_money": "0",
+    "content_type": "0",
+    "save": "1",
+    "ver": "4.0",
+    "_rid": "orbJN5NmVhcRixtI",
+}
+
+response = requests.post(
+    "https://card.weibo.com/article/v3/aj/editor/draft/save",
+    params=params,
+    cookies=cookies,
+    headers=headers,
+    data=data,
+    verify=False,
+)
+print(response.json())
